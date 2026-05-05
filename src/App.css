@@ -1,0 +1,50 @@
+body{
+  font-family: A;
+}
+.iconbutton {
+  transition: all 0.5s !important;
+}
+.iconbutton:hover {
+  background-color: #c2c2c2 !important;
+  box-shadow: 0 9px 9px #22212191;
+}
+.card {
+  transition: all 0.3s ease !important;
+}
+.card:hover {
+  box-shadow: 0 11px 11px #00000085;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+@font-face {
+  font-family: A;
+  src: url("../public/fonts/PlayfairDisplay-Black.ttf");
+}
+@font-face {
+  font-family: B;
+  src: url("../public/fonts/PlayfairDisplay-BlackItalic.ttf");
+}
+@font-face {
+  font-family: C;
+  src: url("../public/fonts/PlayfairDisplay-Bold.ttf");
+}
+@font-face {
+  font-family: D;
+  src: url("../public/fonts/PlayfairDisplay-BoldItalic.ttf");
+}
+@font-face {
+  font-family: E;
+  src: url("../public/fonts/PlayfairDisplay-Medium.ttf");
+}
+@font-face {
+  font-family: F;
+  src: url("../public/fonts/PlayfairDisplay-MediumItalic.ttf");
+}
+@font-face {
+  font-family: G;
+  src: url("../public/fonts/PlayfairDisplay-Regular.ttf");
+}
+@font-face {
+  font-family: H;
+  src: url("../public/fonts/PlayfairDisplay-SemiBoldItalic.ttf");
+}
